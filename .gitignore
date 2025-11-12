@@ -1,0 +1,16 @@
+# Node / React build folders
+node_modules/
+dist/
+build/
+.cache/
+
+# Firebase & environment keys
+.env
+.env.local
+.env.production
+firebase-debug.log
+
+# OS & editor junk
+.DS_Store
+Thumbs.db
+*.log
